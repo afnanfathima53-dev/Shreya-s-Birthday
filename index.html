@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Shreya 💙</title>
+<link rel="icon" href="Favicon.png>💙</text></svg>">
+<style>
+:root{
+--blue1:#00c6ff;
+--blue2:#0072ff;
+--turq:#40e0d0;
+}
+
+/* GLOBAL COMIC SANS */
+*{
+font-family:"Comic Sans MS","Comic Sans",cursive !important;
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+body{
+overflow-x:hidden;
+text-align:center;
+color:#033e5b;
+background:linear-gradient(-45deg,#e0f7ff,#ccf7ff,#b3ecff,#e6faff);
+background-size:400% 400%;
+animation:bgMove 12s ease infinite;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* PASSWORD SCREEN */
+#lockScreen{
+position:fixed;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,var(--blue1),var(--turq));
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:9999;
+color:white;
+}
+
+input{
+padding:12px;
+border-radius:12px;
+border:none;
+margin-top:10px;
+text-align:center;
+}
+
+button{
+margin-top:15px;
+padding:10px 25px;
+border-radius:25px;
+border:none;
+background:white;
+color:var(--blue2);
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+background:var(--blue2);
+color:white;
+}
+
+/* HEADER */
+header{
+padding:80px 20px;
+background:white;
+box-shadow:0 5px 25px rgba(0,0,0,0.08);
+}
+
+.typing{
+font-size:3rem;
+background:linear-gradient(45deg,var(--blue1),var(--blue2),var(--turq));
+-webkit-background-clip:text;
+color:transparent;
+border-right:4px solid var(--blue2);
+white-space:nowrap;
+overflow:hidden;
+width:0;
+animation:typing 3s steps(25,end) forwards, blink .7s infinite;
+}
+
+@keyframes typing{
+from{width:0}
+to{width:100%}
+}
+
+@keyframes blink{
+50%{border-color:transparent}
+}
+
+/* SECTION STYLE */
+.section{
+position:relative;
+max-width:1000px;
+margin:60px auto;
+padding:50px;
+background:white;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+transition:.4s;
+animation:fadeUp 1.5s ease forwards;
+}
+
+.section:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+@keyframes fadeUp{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* GLOW BORDER */
+.section::before{
+content:"";
+position:absolute;
+inset:0;
+border-radius:25px;
+padding:3px;
+background:linear-gradient(45deg,var(--blue1),var(--turq),var(--blue2));
+-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+-webkit-mask-composite:xor;
+mask-composite:exclude;
+pointer-events:none;
+}
+
+/* IMAGE */
+.image-placeholder{
+margin:30px auto;
+width:230px;
+height:230px;
+border-radius:50%;
+background:#d9f7ff;
+display:flex;
+align-items:center;
+justify-content:center;
+border:6px solid var(--turq);
+transition:.4s;
+}
+
+.image-placeholder:hover{
+transform:scale(1.1);
+}
+
+/* HORIZONTAL WISHES */
+.wishes-container{
+overflow:hidden;
+margin-top:40px;
+}
+
+.wishes-track{
+display:flex;
+gap:30px;
+animation:scroll 25s linear infinite;
+}
+
+.wishes-container:hover .wishes-track{
+animation-play-state:paused;
+}
+
+@keyframes scroll{
+0%{transform:translateX(0);}
+100%{transform:translateX(-50%);}
+}
+
+.wish-card{
+min-width:280px;
+perspective:1000px;
+}
+
+.wish-inner{
+position:relative;
+width:100%;
+height:180px;
+transition:transform .8s;
+transform-style:preserve-3d;
+}
+
+.wish-card:hover .wish-inner{
+transform:rotateY(180deg);
+}
+
+.wish-front,.wish-back{
+position:absolute;
+width:100%;
+height:100%;
+backface-visibility:hidden;
+border-radius:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.wish-front{
+background:linear-gradient(135deg,#e0f7ff,#ccf7ff);
+}
+
+.wish-back{
+background:linear-gradient(135deg,#40e0d0,#00c6ff);
+color:white;
+transform:rotateY(180deg);
+}
+
+/* FLOATING CAKE */
+.cake{
+position:fixed;
+bottom:20px;
+right:20px;
+font-size:60px;
+animation:cakeFloat 4s ease-in-out infinite;
+}
+
+@keyframes cakeFloat{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+}
+
+/* CONFETTI */
+.confetti{
+position:fixed;
+width:8px;
+height:8px;
+top:-10px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{transform:translateY(100vh) rotate(360deg);}
+}
+
+/* HEARTS */
+.heart{
+position:fixed;
+font-size:18px;
+animation:floatUp 6s linear infinite;
+}
+
+@keyframes floatUp{
+0%{transform:translateY(100vh);opacity:1;}
+100%{transform:translateY(-10vh);opacity:0;}
+}
+
+/* SPARKLES */
+.sparkle{
+position:fixed;
+width:6px;
+height:6px;
+background:white;
+border-radius:50%;
+animation:sparkle 2s linear infinite;
+}
+
+@keyframes sparkle{
+0%,100%{opacity:0;}
+50%{opacity:1;}
+}
+
+footer{
+padding:40px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="lockScreen">
+<h2>💙 Enter The Secret Birthday Password 💙</h2>
+<p>Hint: Her Name 😉</p>
+<input type="password" id="passwordInput">
+<button onclick="unlock()">Unlock</button>
+</div>
+
+<header>
+<div class="typing"><b>Happy Birthday Shreya 💙🎂</b></div>
+<div id="countdown"></div>
+</header>
+
+<div class="section">
+<h2>🌊 Our Blue Star 🌊</h2>
+<div class="Shreya's Photo.jpeg">Shreya Vijay!</div>
+<img scr="Shreya's Photo.jpeg">
+</div>
+
+<div class="section">
+<h2>💌 A Special Poem 💌</h2>
+<br><br>
+Two grades together, side by side,<br>
+Through classes, talks, and moments shared.<br>
+You’ve been my calm, my little light,<br>
+The kindest soul I’ve ever met.<br><br>
+So sweet, so smart, so beautiful too,<br>
+There’s something special just in you.<br>
+May life feel like your favorite song,<br>
+Soft, happy, and lasting long.<br><br>
+<strong>Happy Birthday 💙</strong>
+</div>
+
+<div class="section">
+<h2>💌 Wishes From Friends 💌</h2>
+
+<div class="wishes-container">
+<div class="wishes-track">
+
+<div class="wish-card">
+<div class="wish-inner">
+<div class="wish-front"><strong>Farhan 💙</strong></div>
+<div class="wish-back">Happy Birthday to someone truly special. May your dreams grow bigger and your worries grow smaller. Have a fantastic year ahead!</div>
+</div>
+</div>
+
+<div class="wish-card">
+<div class="wish-inner">
+<div class="wish-front"><strong>Afnan 🌊</strong></div>
+<div class="wish-back">May your life be as beautiful as your smile and, Keep shining like the bright blue star you are!!</div>
+</div>
+</div>
+
+<div class="wish-card">
+<div class="wish-inner">
+<div class="wish-front"><strong>Shalom ✨</strong></div>
+<div class="wish-back">Happy Birthday Shreya God bless u and have a great year ahead!</div>
+</div>
+</div>
+
+<div class="wish-card">
+<div class="wish-inner">
+<div class="wish-front"><strong>Nayanika ✨</strong></div>
+<div class="wish-back">Happy Birthday Shreya , you are my amazing friend you have helped me through so much . Happy birthday again and have an amazing day ahead</div>
+</div>
+</div>
+
+<!-- duplicates for smooth loop -->
+
+<div class="wish-card">
+<div class="wish-inner">
+<div class="wish-front"><strong>Farhan 💙</strong></div>
+<div class="wish-back">Happy Birthday to someone truly special. May your dreams grow bigger and your worries grow smaller. Have a fantastic year ahead!</div>
+</div>
+</div>
+
+<div class="wish-card">
+<div class="wish-inner">
+<div class="wish-front"><strong>Afnan 🌊</strong></div>
+<div class="wish-back">May your life be as beautiful as your smile and, Keep shining like the bright blue star you are!!</div>
+</div>
+</div>
+
+<div class="wish-card">
+<div class="wish-inner">
+<div class="wish-front"><strong>Shalom ✨</strong></div>
+<div class="wish-back">Happy Birthday Shreya God bless u and have a great year ahead!</div>
+</div>
+</div>
+
+<div class="wish-card">
+<div class="wish-inner">
+<div class="wish-front"><strong>Nayanika ✨</strong></div>
+<div class="wish-back">Happy Birthday Shreya , you are my amazing friend you have helped me through so much . Happy birthday again and have an amazing day ahead</div>
+</div>
+</div>
+
+<footer>
+Made with 💙 for Shreya | Two Grades Strong
+</footer>
+
+<div class="cake">🎂</div>
+
+<script>
+function unlock(){
+if(document.getElementById("passwordInput").value.toLowerCase()==="shreya"){
+document.getElementById("lockScreen").style.display="none";
+alert("🎉 SURPRISE SHREYA 💙✨");
+}else{
+alert("Wrong password 💔");
+}
+}
+
+/* Countdown - change date */
+var birthday=new Date("2026-12-31").getTime();
+setInterval(function(){
+var now=new Date().getTime();
+var distance=birthday-now;
+var days=Math.floor(distance/(1000*60*60*24));
+document.getElementById("countdown").innerHTML="Countdown: "+days+" days 💙";
+},1000);
+
+/* Confetti */
+setInterval(function(){
+var c=document.createElement("div");
+c.classList.add("confetti");
+c.style.left=Math.random()*100+"vw";
+c.style.background=["#00c6ff","#40e0d0","#0072ff"][Math.floor(Math.random()*3)];
+c.style.animationDuration=(Math.random()*3+2)+"s";
+document.body.appendChild(c);
+setTimeout(()=>c.remove(),5000);
+},200);
+
+/* Hearts */
+setInterval(function(){
+var h=document.createElement("div");
+h.classList.add("heart");
+h.innerHTML="💙";
+h.style.left=Math.random()*100+"vw";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+},800);
+
+/* Sparkles */
+setInterval(function(){
+var s=document.createElement("div");
+s.classList.add("sparkle");
+s.style.left=Math.random()*100+"vw";
+s.style.top=Math.random()*100+"vh";
+document.body.appendChild(s);
+setTimeout(()=>s.remove(),2000);
+},300);
+</script>
+
+</body>
+</html>
